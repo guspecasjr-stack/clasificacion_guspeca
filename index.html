@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11.º Circuito de Ajedrez Campeones Mundiales · Escuela de Ajedrez Guspeca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="circuito.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+
+    <img class="club-logo" src="FOTOS/LOGO_GUSPECA.png" alt="Logotipo de la Escuela de Ajedrez Guspeca"
+         onerror="this.style.display='none'">
+    <span class="eyebrow">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a2.2 2.2 0 0 1 1 4.16V7h2v2h-2v1.2c1.9.7 3.2 2.3 3.2 4.3 0 1.1-.4 2.1-1 2.9l1.3 2.1H7.5l1.3-2.1c-.6-.8-1-1.8-1-2.9 0-2 1.3-3.6 3.2-4.3V9H9V7h2v-.84A2.2 2.2 0 0 1 12 2Zm-6 19h12v1.5H6V21Z"/></svg>
+      Escuela de Ajedrez Guspeca
+    </span>
+    <h1>11.º Circuito de Ajedrez <em>Campeones Mundiales</em></h1>
+    <p>Clasificación general acumulada después de 11 torneos. La jornada más reciente es el torneo <strong style="color:#f3dcaa">Bobby Fischer</strong>.</p>
+    <div class="meta">
+      <span class="pill gold">Jornada 11 · Bobby Fischer</span>
+      <span class="pill">Puntos hasta el 8.º lugar</span>
+      <span class="pill">Secundaria y Preparatoria en Juvenil</span>
+      <span class="pill">Universidad en Abierta</span>
+    </div>
+  </div>
+
+  <section class="event-showcase" aria-label="Puntuación, galería y frases de ajedrez">
+    <div class="showcase-top">
+      <div class="points-card">
+        <h2>Puntuación por lugar</h2>
+        <div class="points-table">
+          <div class="points-row"><span>1.º lugar</span><b>100 pts</b></div>
+          <div class="points-row"><span>2.º lugar</span><b>80 pts</b></div>
+          <div class="points-row"><span>3.º lugar</span><b>70 pts</b></div>
+          <div class="points-row"><span>4.º lugar</span><b>60 pts</b></div>
+          <div class="points-row"><span>5.º lugar</span><b>50 pts</b></div>
+          <div class="points-row"><span>6.º lugar</span><b>40 pts</b></div>
+          <div class="points-row"><span>7.º lugar</span><b>30 pts</b></div>
+          <div class="points-row"><span>8.º lugar</span><b>25 pts</b></div>
+          <div class="points-row points-zero"><span>Del 9.º lugar en adelante</span><b>0 pts</b></div>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-heading">
+          <h2>Galería del circuito</h2>
+          <div class="gallery-controls">
+            <button class="gallery-arrow" id="photoPrev" aria-label="Fotografía anterior">‹</button>
+            <button class="gallery-arrow" id="photoNext" aria-label="Fotografía siguiente">›</button>
+          </div>
+        </div>
+        <div class="photo-window">
+          <div class="photo-track" id="photoTrack">
+            <figure class="photo-slide"><img src="FOTOS/evento01.jpg" alt="Fotografía de la jornada 11" onerror="this.style.display='none'"><div class="photo-placeholder">
+Fotografía 1 · Momentos del torneo</div><figcaption>La pasión por el ajedrez nos reúne</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento02.jpg" alt="Participantes del circuito" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 2 · Participantes</div><figcaption>Concentración, estrategia y aprendizaje</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento03.jpg" alt="Partidas del torneo" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 3 · Partidas</div><figcaption>Cada partida cuenta una historia</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento04.jpg" alt="Premiación del torneo" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 4 · Premiación</div><figcaption>Celebramos el esfuerzo de cada jugador</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento05.jpg" alt="Categoría Abierta" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 5 · Premiación categoría Abierta</div><figcaption>Cuando estes listo este será tu momento.</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento06.jpg" alt="11º Torneo Circuito Campeones Mundiales GUSPECA" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 6 · Recuerdo del evento</div><figcaption>11º Torneo Circuito Campeones Mundiales GUSPECA</figcaption></figure>
+            <figure class="photo-slide"><img src="FOTOS/evento07.jpg" alt="Ganadores de la rifa patrocinada por el Ing. Onofre" onerror="this.style.display='none'"><div class="photo-placeholder">Fotografía 7 · Premiación categoría Abierta</div><figcaption>Ganadores de la rifa patrocinada por el Ing. Onofre</figcaption></figure>
+
+          </div>
+        </div>
+        <div class="photo-dots" id="photoDots" aria-label="Seleccionar fotografía">
+          <button class="photo-dot" aria-label="Fotografía 1" aria-current="true" data-slide="0"></button>
+          <button class="photo-dot" aria-label="Fotografía 2" aria-current="false" data-slide="1"></button>
+          <button class="photo-dot" aria-label="Fotografía 3" aria-current="false" data-slide="2"></button>
+          <button class="photo-dot" aria-label="Fotografía 4" aria-current="false" data-slide="3"></button>
+          <button class="photo-dot" aria-label="Fotografía 5" aria-current="false" data-slide="4"></button>
+          <button class="photo-dot" aria-label="Fotografía 6" aria-current="false" data-slide="5"></button>
+          <button class="photo-dot" aria-label="Fotografía 7" aria-current="false" data-slide="6"></button>
+
+        </div>
+      </div>
+    </div>
+    <div class="chess-ticker" aria-label="Frases de ajedrez en movimiento">
+      <div class="ticker-track">
+        <span>El ajedrez es el arte de pensar antes de mover.</span>
+	<span>De pocas partidas he aprendido tanto como de la mayoría de mis derrotas. (J. R. Capablanca, ex campeón del mundo)</span>
+
+        <span>En el Ajedrez, como en la vida, la mejor jugada es siempre la que se realiza. (Dr. S.Tarrasch, Clásico del Ajedrez) </span>
+        <span>Cada posición es una nueva oportunidad.</span> 
+<span>La estrategia convierte las ideas en planes.</span>
+        <span>No gana quien mueve más rápido, sino quien comprende mejor.</span>
+        <span>Aprender de cada partida es avanzar en el tablero.</span>
+        <span>La paciencia también es una jugada maestra.</span>
+        <span>El ajedrez es el arte de pensar antes de mover.</span>
+      </div>
+    </div>
+  </section>
+</header>
+
+
+<aside class="sponsor-rail" aria-label="Patrocinadores">
+  <h2>Patrocinadores</h2>
+  <div class="sponsor-viewport">
+  <div class="sponsor-track" aria-live="off">
+    <!-- Agrega o elimina bloques sponsor-logo para administrar los patrocinadores. -->
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_01.png" alt="Logotipo de AQA" onerror="this.style.display='none'"><span>AQA</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_02.png" alt="Logotipo de Rincon Hidalgo" onerror="this.style.display='none'"><span>Rincon Hidalgo</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_03.png" alt="Logotipo de Terabyte" onerror="this.style.display='none'"><span>Terabyte</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_04.png" alt="Logotipo de Pinturas FER" onerror="this.style.display='none'"><span>Pinturas FER</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_05.png" alt="Logotipo de Sauvette Studio" onerror="this.style.display='none'"><span>Sauvette Studio</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_06.png" alt="Logotipo de Plaza y Tecnología" onerror="this.style.display='none'"><span>Plaza y Tecnología</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_07.png" alt="Logotipo de Creative Lasser" onerror="this.style.display='none'"><span>Creative Lasser</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_08.png" alt="Logotipo de IMEI" onerror="this.style.display='none'"><span>IMEI</span></div>
+    <div class="sponsor-logo"><img src="FOTOS/PATROCINADOR_09.png" alt="Logotipo de PODERART" onerror="this.style.display='none'"><span>PODERART</span></div>
+  </div>
+  </div>
+
+  <div class="sponsor-main">
+    <img src="FOTOS/LOGO_GUSPECA.png" alt="Escuela de Ajedrez Guspeca, organizador"
+         onerror="this.style.display='none'">
+  </div>
+</aside>
+
+<div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar fotografía">×</button>
+  <img id="lightboxImage" alt="">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<nav class="tabs-wrap" aria-label="Categorías">
+  <div class="tabs" role="tablist" id="tabs"></div>
+</nav>
+
+<main id="main">
+  <section>
+    <div class="cat-head">
+      <div>
+        <h2 id="catName"></h2>
+        <div class="sub" id="catSub"></div>
+      </div>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="podium" id="podium"></div>
+
+    <div class="panel">
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Buscar jugador…" autocomplete="off" aria-label="Buscar jugador">
+        </label>
+        <div class="seg" role="group" aria-label="Vista de la tabla">
+          <button id="vCompact" aria-pressed="true">Resumen</button>
+          <button id="vFull" aria-pressed="false">Detalle por torneo</button>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--gold)"></i>Bobby Fischer (jornada 11)</span>
+        <span><i style="background:#0a1828"></i>Total acumulado</span>
+        <span style="color:var(--up);font-weight:600">▲ sube</span>
+        <span style="color:var(--down);font-weight:600">▼ baja</span>
+        <span class="compact-hint" id="hint">Toca un jugador para ver sus puntos por torneo</span>
+      </div>
+      <div class="scroll">
+        <table id="tbl"></table>
+      </div>
+    </div>
+
+    <div class="note">
+      <div><strong>Cómo leer la tabla.</strong> Las primeras diez columnas corresponden a los torneos históricos del circuito y la columna dorada al 11.º torneo, Bobby Fischer. El total suma las 11 jornadas. Solo se otorgan puntos hasta el 8.º lugar de cada torneo. Circuito Campeones Mundiales SJR (CCM) indica que no hubo puntos en ese torneo.</div>
+    </div>
+  </section>
+</main>
+
+<footer>Escuela de Ajedrez Guspeca · 11.º Circuito de Ajedrez Campeones Mundiales · La clasificación conserva el historial previo y agrega los puntos de la jornada 11.· 11.º · Construcción, Revisión y mejoras por Luis F. Gonzalez ·</footer>
+
+<script src="circuito.js" defer></script>
+</body>
+</html>
